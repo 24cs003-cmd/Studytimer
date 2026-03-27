@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "1774592337383",
+      "email": "live@test.com",
+      "password": "$2b$10$VjrIcNrJ555T0qJQH4NVsudH7COSi/RBvmnHtIYBWDKB/IEASNh36"
+    },
+    {
+      "id": "1774592421647",
+      "email": "ajaykrishnan0816@gmail.com",
+      "password": "$2b$10$oTxqkYf8t0xy8iVDSOfpd.G2vSdc3m3Sif04M2VWdOxOWAEPoMczG"
+    }
+  ],
+  "sessions": []
+}
